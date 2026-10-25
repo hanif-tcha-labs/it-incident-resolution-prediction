@@ -6,11 +6,20 @@ The trained model and evaluation artifacts are included. The notebooks document 
 
 ## Screenshots
 
-![Live simulator](docs/images/01_live_simulator.png)
+**Target distribution**
+![Target distribution](docs/images/01_target_distribution.png)
 
-![Ticket predictor](docs/images/02_ticket_predictor.png)
+**Boxplot: Resolution time by priority**
+![Boxplot: Resolution time by priority](docs/images/02_box_by_priority.png)
 
-![Model monitoring](docs/images/03_model_monitoring.png)
+**Live simulator**
+![Live simulator](docs/images/03_live_simulator.png)
+
+**Ticket predictor**
+![Ticket predictor](docs/images/04_ticket_predictor.png)
+
+**Model monitoring**
+![Model monitoring](docs/images/05_model_monitoring.png)
 
 ---
 
